@@ -32,7 +32,7 @@
 
 ## Siguiente acción
 
-1. **Agente:** comprobar que el workflow «MultiDeck — browser QA de demo y privacidad» pase en el PR #18 y, tras la fusión, en la rama predeterminada. Si falla, corregirlo en la misma rama.
+1. **Agente:** tras fusionar #18, comprobar que el workflow «MultiDeck — browser QA de demo y privacidad» pase también en la rama predeterminada (en el PR ya pasó, run 46178161086). Si falla, corregirlo en una rama nueva.
 2. **Propietario:** fusionar ese PR y, para desbloquear #13, indicar qué plataformas/API, hosting y dominio se autorizan.
 3. Sin esa autorización no queda trabajo autónomo de producto: lo restante de #12 es manual (dispositivos y lectores de pantalla) o una decisión del propietario (licencia, protección y nombre de la rama).
 
@@ -48,7 +48,7 @@ Formato obligatorio, una entrada por tarea y la más reciente arriba: **fecha ·
     - `python3 tests/browser-qa.py` → éxito.
     - `node --test tests/*.test.cjs` → 5/5.
     - `test_project_memory` → 2/2.
-  - **No probado:** la ejecución en la CI de GitHub, pendiente en el PR #18.
+  - **CI en GitHub (PR #18, `b50a0fe`):** browser QA con la nueva prueba en éxito (run 46178161086) e integridad local en éxito (run 46178161127).
   - **Bloqueos:** #13 (autorizaciones del propietario) y la parte manual de #12.
   - **Siguiente acción:** la indicada en «Siguiente acción».
 
