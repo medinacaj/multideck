@@ -41,6 +41,7 @@
 
 Formato obligatorio, una entrada por tarea y la más reciente arriba: **fecha · agente · tarea · rama/PR/SHA · pruebas (comando → resultado, entorno) · bloqueos · siguiente acción.**
 
+- **2026-11-28 · Claude Code · Reanudación en nuevo chat:** contraste con GitHub en vivo: 0 PR abiertos, issues abiertos solo #12 y #13, rama predeterminada `claude/intelligent-cray-7r5z52` en `ead8348` (sin diferencias de contenido con la rama de trabajo `claude/multideck-resume-mpiuf0`). Sin cambios de código; pruebas NO EJECUTADAS (no hubo cambios). La memoria coincide con el estado real. Bloqueo: autorizaciones del propietario (#13) y parte manual de #12. Siguiente acción: la indicada arriba.
 - **2026-11-28 · Claude Code · Verificación tras fusionar #18:** browser QA en éxito en la rama predeterminada (`5e9e9b6`, run 46178678458). Memoria actualizada en `docs/memoria-postmerge-18`. Siguiente acción: esperar las decisiones del propietario.
 - **2026-11-28 · Claude Code · Contraste, foco y zoom 200 % (parte automatizable de #12)**
   - **Antes de empezar:** con autorización del propietario («De acuerdo, continúa») se fusionó #17 (`e514c3c`) y se cerró #16 como sustituido.
