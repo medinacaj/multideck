@@ -14,32 +14,34 @@
 
 | Aspecto | Estado | Evidencia |
 |---|---|---|
-| Rama predeterminada | `claude/intelligent-cray-7r5z52` en `f4fe8b0` (incluye #17, fusionado en `e514c3c`) | `git log`, 2026-11-28 |
+| Rama predeterminada | `claude/intelligent-cray-7r5z52` en `5e9e9b6` (incluye #17 y #18) | `git log`, 2026-11-28 |
 | Producto | **DEMO v1** completa: Inicio (columnas), Bandeja, Calendario con editor, Analítica, marcas con Todo/Nada | PR #11, [AUDITORIA-2026-11-15.md](AUDITORIA-2026-11-15.md) |
 | Publicación | GitHub Pages desde la raíz: <https://medinacaj.github.io/multideck/> | Pages run 43725975181 (PR #9). **No verificada en vivo** el 2026-11-28: el entorno del agente no accede a `github.io` |
 | Último cambio de app | `ea0ea6f` (PR #11, 2026-11-16) | `git log -- js css index.html` |
-| CI en rama predeterminada | Browser QA: éxito, run 43783837534 (`ea0ea6f`). Integridad local: éxito, run 44596175854 (`0efc1b9`) | GitHub Actions |
-| Accesibilidad automatizada (#12) | Contraste de texto ≥ 4,5:1 / 3:1, foco ≥ 3:1 y zoom 200 % sin desbordamiento: **sin fallos** en Chromium. Pendiente la parte manual (lectores de pantalla, dispositivos reales) | `tests/a11y-contrast.py`, rama `test/a11y-contraste-zoom-20261128` |
+| CI en rama predeterminada | Browser QA (incluye contraste y zoom): éxito, run 46178678458 (`5e9e9b6`). Integridad local: éxito, run 44596175854 (`0efc1b9`) | GitHub Actions |
+| Accesibilidad automatizada (#12) | Contraste de texto ≥ 4,5:1 / 3:1, foco ≥ 3:1 y zoom 200 % sin desbordamiento: **sin fallos** en Chromium. Pendiente la parte manual (lectores de pantalla, dispositivos reales) | `tests/a11y-contrast.py`, PR #18 (`5e9e9b6`) |
 | Fase operativa (#13) | **No iniciada**; bloqueada por autorizaciones del propietario | Issue #13 |
 
 ## Cambios pendientes y trabajo abierto
 
-- **PR #18** (rama `test/a11y-contraste-zoom-20261128`): prueba de contraste, foco y zoom 200 % integrada en el workflow Browser QA. Pendiente de revisión y fusión.
 - **Issue #13** [P0]: gestor social operativo con backend real. Bloqueo externo: elegir plataformas/API oficiales, credenciales de desarrollador, dominio y hosting. Sin esa autorización **no se implementan integraciones**.
 - **Issue #12**: la parte automatizable de contraste y zoom ya está cubierta. Sigue pendiente, a cargo del propietario o de una persona con los dispositivos: lectores de pantalla (VoiceOver/NVDA), Safari en iPhone y Android con zoom real, decisión de licencia (no existe `LICENSE`) y protección de la rama predeterminada (`protected:false`).
-- **Ramas de PR ya cerrados**, conservadas sin borrar: `feat/redirect-raiz` (#4), `feat/app-en-raiz` (#5, sustituido por #9), `governance/legal-tech-review-20261018` (#1), `chore/multi-ai-handoff-2026-10` (#2), `codex/*` (#7–#11), `chore/project-memory-sync-20261119` (#14), `docs/decentralized-continuity-20261120` (#15), `docs/readme-continuidad-20261121` (#16, cerrado como sustituido por #17), `docs/memoria-continuidad-20261128` (#17). Borrarlas requiere autorización del propietario.
+- **Ramas de PR ya cerrados**, conservadas sin borrar: `feat/redirect-raiz` (#4), `feat/app-en-raiz` (#5, sustituido por #9), `governance/legal-tech-review-20261018` (#1), `chore/multi-ai-handoff-2026-10` (#2), `codex/*` (#7–#11), `chore/project-memory-sync-20261119` (#14), `docs/decentralized-continuity-20261120` (#15), `docs/readme-continuidad-20261121` (#16, cerrado como sustituido por #17), `docs/memoria-continuidad-20261128` (#17), `test/a11y-contraste-zoom-20261128` (#18). Borrarlas requiere autorización del propietario.
 - **Decisión pendiente:** renombrar la rama predeterminada (ver DECISIONES.md, «Hecho vigente»).
 
 ## Siguiente acción
 
-1. **Agente:** tras fusionar #18, comprobar que el workflow «MultiDeck — browser QA de demo y privacidad» pase también en la rama predeterminada (en el PR ya pasó, run 46178161086). Si falla, corregirlo en una rama nueva.
-2. **Propietario:** fusionar ese PR y, para desbloquear #13, indicar qué plataformas/API, hosting y dominio se autorizan.
-3. Sin esa autorización no queda trabajo autónomo de producto: lo restante de #12 es manual (dispositivos y lectores de pantalla) o una decisión del propietario (licencia, protección y nombre de la rama).
+1. **Propietario (bloquea #13):** indicar qué plataformas/API sociales, hosting y dominio se autorizan. Con esa respuesta, el agente redacta el ADR/contrato de la fase operativa antes de escribir código.
+2. **Propietario o persona con dispositivos (#12, manual):** VoiceOver en iPhone, NVDA en Windows y navegador en Android con zoom real.
+3. **Propietario (#12, decisiones):** licencia, protección de la rama predeterminada y su nombre.
+
+**No queda trabajo autónomo de agente** hasta recibir alguna de esas respuestas. Un agente nuevo no debe abrir otra auditoría genérica (ver CRITERIOS, «No rehacer por reflejo»).
 
 ## Bitácora de sesiones
 
 Formato obligatorio, una entrada por tarea y la más reciente arriba: **fecha · agente · tarea · rama/PR/SHA · pruebas (comando → resultado, entorno) · bloqueos · siguiente acción.**
 
+- **2026-11-28 · Claude Code · Verificación tras fusionar #18:** browser QA en éxito en la rama predeterminada (`5e9e9b6`, run 46178678458). Memoria actualizada en `docs/memoria-postmerge-18`. Siguiente acción: esperar las decisiones del propietario.
 - **2026-11-28 · Claude Code · Contraste, foco y zoom 200 % (parte automatizable de #12)**
   - **Antes de empezar:** con autorización del propietario («De acuerdo, continúa») se fusionó #17 (`e514c3c`) y se cerró #16 como sustituido.
   - **Cambio:** nueva prueba `tests/a11y-contrast.py`, añadida al workflow `browser-qa.yml`. Mide el contraste de todos los textos visibles en las cuatro vistas a 1280×800, 390×844 y 640×400 (zoom 200 %), además de cuatro estados con colores propios: diálogo con error, aviso, conversación abierta y editor con errores. Incluye un control negativo y el contraste del foco en 40 tabulaciones. Rama `test/a11y-contraste-zoom-20261128`, PR #18, base `f4fe8b0`.
