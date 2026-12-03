@@ -1,13 +1,13 @@
 # Estado GitHub automático — medinacaj/multideck
 
-**Consulta UTC:** 2026-12-02 08:19:13 UTC
+**Consulta UTC:** 2026-12-03 12:58:00 UTC
 
 > Solo metadatos GitHub. CI ≠ despliegue, demo ≠ producción, N/D ≠ éxito.
 > Archivo generado: no modificar decisiones, secretos ni registros manuales.
 
 ## Rama predeterminada
 - Rama: `claude/intelligent-cray-7r5z52`
-- SHA: `a2cdae8ab6ccc9559a1f5418395706d110de24ef`
+- SHA: `870ca625919c6475c31bcca1437e01ed0bf22480`
 
 ## PR abiertos
 - [#21](https://github.com/medinacaj/multideck/pull/21) draft | SHA `c82d76d770cf74bf990bd17d143e00e323940609`
@@ -18,7 +18,9 @@
 - [#12](https://github.com/medinacaj/multideck/issues/12)
 
 ## Últimas ejecuciones Actions
-- [46840163471](https://github.com/medinacaj/multideck/actions/runs/46840163471) in_progress | SHA `a2cdae8ab6ccc9559a1f5418395706d110de24ef`
+- [47110801099](https://github.com/medinacaj/multideck/actions/runs/47110801099) in_progress | SHA `870ca625919c6475c31bcca1437e01ed0bf22480`
+- [46840195164](https://github.com/medinacaj/multideck/actions/runs/46840195164) success | SHA `870ca625919c6475c31bcca1437e01ed0bf22480`
+- [46840163471](https://github.com/medinacaj/multideck/actions/runs/46840163471) success | SHA `a2cdae8ab6ccc9559a1f5418395706d110de24ef`
 - [46539407790](https://github.com/medinacaj/multideck/actions/runs/46539407790) success | SHA `a2cdae8ab6ccc9559a1f5418395706d110de24ef`
 - [46539379717](https://github.com/medinacaj/multideck/actions/runs/46539379717) success | SHA `6ecd9a5336607c4828ed74000d7f864bea884c22`
 - [46297953708](https://github.com/medinacaj/multideck/actions/runs/46297953708) success | SHA `6ecd9a5336607c4828ed74000d7f864bea884c22`
@@ -26,8 +28,6 @@
 - [46236636193](https://github.com/medinacaj/multideck/actions/runs/46236636193) skipped | SHA `c82d76d770cf74bf990bd17d143e00e323940609`
 - [46235164939](https://github.com/medinacaj/multideck/actions/runs/46235164939) skipped | SHA `a581c2890fdc3855afea5f5cc4cf693b48fd2644`
 - [46178914180](https://github.com/medinacaj/multideck/actions/runs/46178914180) success | SHA `ead8348088887d342e81579552011a30bef5e1c5`
-- [46178896327](https://github.com/medinacaj/multideck/actions/runs/46178896327) skipped | SHA `125e21b843bdb26afffc5259ae004d164cc3bc83`
-- [46178895536](https://github.com/medinacaj/multideck/actions/runs/46178895536) success | SHA `2af76f466b6a5e7290947011e6185fdaf59a2f45`
 
 ## Estado del entorno
 - **N/D: despliegue no verificado por GitHub Actions.**
